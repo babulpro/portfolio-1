@@ -13,8 +13,14 @@ export default function FAQ() {
   };
 
   return (
-    <section id="faq" className="py-24 relative bg-slate-50/50 dark:bg-slate-900/30 border-t border-slate-200/80 dark:border-slate-800/80">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="faq" className="py-24 relative overflow-hidden bg-slate-50/40 dark:bg-slate-900/25 border-t border-slate-200/80 dark:border-slate-800/80">
+      {/* Background Ambient Glow */}
+      <div
+        className="absolute top-1/2 -right-36 -translate-y-1/2 w-[500px] h-[350px] bg-gradient-to-l from-indigo-600/12 via-blue-500/10 to-transparent blur-[130px] pointer-events-none rounded-full"
+        aria-hidden="true"
+      />
+
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         {/* FAQ Header */}
         <div className="text-center mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50 border border-blue-200/60 dark:border-blue-800/60 mb-3">

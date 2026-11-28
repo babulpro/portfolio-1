@@ -87,8 +87,14 @@ export default function CostEstimator({ onQuoteSelected }: CostEstimatorProps) {
   };
 
   return (
-    <section id="estimator" className="py-24 bg-slate-50/70 dark:bg-slate-900/40 border-y border-slate-200/80 dark:border-slate-800/80">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="estimator" className="py-24 relative overflow-hidden bg-slate-50/40 dark:bg-slate-900/30 border-y border-slate-200/80 dark:border-slate-800/80">
+      {/* Background Ambient Glow */}
+      <div
+        className="absolute top-1/3 -left-36 w-[500px] h-[350px] bg-gradient-to-tr from-indigo-600/12 via-blue-500/10 to-transparent blur-[130px] pointer-events-none rounded-full"
+        aria-hidden="true"
+      />
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50 border border-blue-200/60 dark:border-blue-800/60 mb-4">

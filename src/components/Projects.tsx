@@ -31,8 +31,18 @@ export default function Projects() {
       : projects.filter((p) => p.category === filter);
 
   return (
-    <section id="projects" className="py-24 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="projects" className="py-24 relative overflow-hidden">
+      {/* Background Animated Gradient Blobs */}
+      <div
+        className="absolute top-1/4 -left-32 w-[550px] h-[380px] bg-gradient-to-tr from-blue-600/15 via-indigo-500/10 to-emerald-500/5 blur-[140px] pointer-events-none rounded-full"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute bottom-1/4 -right-32 w-[500px] h-[350px] bg-gradient-to-bl from-indigo-600/15 via-purple-500/10 to-blue-500/5 blur-[130px] pointer-events-none rounded-full"
+        aria-hidden="true"
+      />
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         {/* Section Heading */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div>

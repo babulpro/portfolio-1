@@ -54,7 +54,8 @@ body {
   background-size: 24px 24px;
 }
 
-.dark .bg-grid-pattern {
+:where(.dark, .dark *) .bg-grid-pattern,
+.dark.bg-grid-pattern {
   background-image: radial-gradient(rgba(51, 65, 85, 0.4) 1px, transparent 1px);
   background-size: 24px 24px;
 }

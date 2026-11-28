@@ -43,7 +43,7 @@ export default function Hero() {
   }, [roles.length]);
 
   return (
-    <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden bg-grid-pattern">
+    <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
       {/* Background Animated Gradient Blobs */}
       <div
         className="absolute top-1/4 left-1/4 w-[500px] h-[350px] bg-gradient-to-tr from-blue-600/20 via-indigo-500/15 to-emerald-500/10 blur-[130px] pointer-events-none rounded-full animate-pulse-glow"
