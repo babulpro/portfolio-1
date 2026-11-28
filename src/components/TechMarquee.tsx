@@ -21,7 +21,7 @@ export default function TechMarquee() {
     { name: "TypeScript 5.x", icon: Code2, color: "text-indigo-400" },
     { name: "Tailwind CSS v4", icon: Flame, color: "text-sky-400" },
     { name: "Node.js & Express", icon: Server, color: "text-emerald-500" },
-    { name: "PostgreSQL & Prisma", icon: Database, color: "text-blue-400" },
+    { name: "MySQL & Prisma", icon: Database, color: "text-blue-400" },
     { name: "MongoDB & Mongoose", icon: Database, color: "text-green-500" },
     { name: "Stripe Payment Gateway", icon: CreditCard, color: "text-purple-400" },
     { name: "REST APIs & Webhooks", icon: Cpu, color: "text-amber-400" },

@@ -70,13 +70,6 @@ export interface PortfolioData {
   projects: Project[];
   skills: SkillCategory[];
   experience: ExperienceItem[];
-  testimonials: {
-    name: string;
-    role: string;
-    company: string;
-    content: string;
-    avatar: string;
-  }[];
   faqs: {
     question: string;
     answer: string;
@@ -133,12 +126,12 @@ export const portfolioData: PortfolioData = {
       title: "Full-Stack Web Application",
       description:
         "End-to-end web apps with authentication, database models, payment processing, and administrative dashboards.",
-      startingPrice: "$399",
+      startingPrice: "$299",
       deliveryTime: "7 - 14 Days",
       popular: true,
       features: [
         "Next.js App Router & React Server Components",
-        "PostgreSQL / MongoDB Database Design",
+        "MySQL / MongoDB Database Design",
         "Secure User Auth (NextAuth, Supabase, Firebase)",
         "Stripe / Payment Gateway Integration",
         "Mobile-responsive & cross-browser tested",
@@ -150,7 +143,7 @@ export const portfolioData: PortfolioData = {
       title: "High-Converting Landing Page",
       description:
         "Modern, ultra-fast landing pages for startups, businesses, and digital creators designed to convert traffic.",
-      startingPrice: "$149",
+      startingPrice: "$119",
       deliveryTime: "2 - 4 Days",
       popular: false,
       features: [
@@ -167,7 +160,7 @@ export const portfolioData: PortfolioData = {
       title: "API Development & Third-Party Integration",
       description:
         "Custom RESTful APIs, webhook receivers, database migrations, and connecting external services.",
-      startingPrice: "$199",
+      startingPrice: "$149",
       deliveryTime: "3 - 7 Days",
       popular: false,
       features: [
@@ -184,7 +177,7 @@ export const portfolioData: PortfolioData = {
       title: "Bug Fixing & Performance Audit",
       description:
         "Resolving frustrating hydration errors, CSS layout glitches, slow page loads, and mobile responsiveness bugs.",
-      startingPrice: "$79",
+      startingPrice: "$49",
       deliveryTime: "24 - 48 Hours",
       popular: false,
       features: [
@@ -383,7 +376,7 @@ export const portfolioData: PortfolioData = {
       skills: [
         { name: "Node.js & Express.js", level: 86 },
         { name: "REST APIs & Route Handlers", level: 90 },
-        { name: "PostgreSQL & Prisma ORM", level: 84 },
+        { name: "MySQL & Prisma ORM", level: 88 },
         { name: "MongoDB & Mongoose", level: 85 },
         { name: "Authentication (NextAuth, JWT, OAuth)", level: 88 },
       ],
@@ -408,7 +401,7 @@ export const portfolioData: PortfolioData = {
       description:
         "Delivering modern web applications, landing pages, and API integrations for startups, small businesses, and digital entrepreneurs.",
       achievements: [
-        "Developed full-stack web applications using Next.js, TypeScript, Tailwind, and relational databases.",
+        "Developed full-stack web applications using Next.js, TypeScript, Tailwind, MySQL, and Prisma.",
         "Optimized client websites to achieve 95+ Google Lighthouse scores in Performance and Accessibility.",
         "Integrated secure payment gateways (Stripe) and authentication systems.",
       ],
@@ -425,32 +418,6 @@ export const portfolioData: PortfolioData = {
         "Deepened mastery in DOM manipulation, asynchronous programming, and responsive UI design.",
         "Participated in developer communities, code reviews, and open-source explorations.",
       ],
-    },
-  ],
-  testimonials: [
-    {
-      name: "Alex Mercer",
-      role: "Startup Founder",
-      company: "SaaS Launchpad",
-      content:
-        "Babul delivered our MVP in less than 10 days. The code was clean, the UI was buttery smooth, and he proactively pointed out performance fixes that saved us hosting costs. Highly recommended!",
-      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80",
-    },
-    {
-      name: "Marcus Vance",
-      role: "E-commerce Director",
-      company: "Nordic Goods",
-      content:
-        "We had terrible mobile loading times and hydration bugs that were hurting our conversions. Babul diagnosed and fixed everything within 48 hours. Our mobile sales increased immediately.",
-      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80",
-    },
-    {
-      name: "Sarah Jenkins",
-      role: "Product Lead",
-      company: "Apex Digital",
-      content:
-        "Working with Babul was effortless. Great communication, always on time, and his attention to accessibility and clean code standards was top tier.",
-      avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80",
     },
   ],
   faqs: [

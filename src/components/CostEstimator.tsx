@@ -16,39 +16,39 @@ export default function CostEstimator({ onQuoteSelected }: CostEstimatorProps) {
     {
       id: "landing",
       name: "High-Speed Landing Page",
-      price: 149,
+      price: 119,
       days: 3,
       desc: "Responsive marketing page, SEO & WhatsApp capture",
     },
     {
       id: "fullstack",
       name: "Full-Stack Web App MVP",
-      price: 399,
+      price: 299,
       days: 10,
       desc: "Custom database, backend APIs, responsive Next.js frontend",
     },
     {
       id: "api",
       name: "API / Third-Party Integration",
-      price: 199,
+      price: 149,
       days: 5,
       desc: "REST endpoints, webhooks, or third-party service connections",
     },
     {
       id: "fix",
       name: "Performance & Bug Fixing",
-      price: 79,
+      price: 49,
       days: 2,
       desc: "Fix hydration issues, CSS bugs, and speed bottlenecks",
     },
   ];
 
   const addonsList = [
-    { id: "auth", name: "User Auth & Roles (NextAuth/OAuth)", price: 89, days: 2 },
-    { id: "payments", name: "Stripe Checkout / Subscriptions", price: 99, days: 2 },
-    { id: "database", name: "PostgreSQL/MongoDB Schema Design", price: 89, days: 1 },
-    { id: "seo", name: "Comprehensive SEO & OpenGraph Setup", price: 49, days: 1 },
-    { id: "analytics", name: "Google Analytics & Event Tracking", price: 39, days: 1 },
+    { id: "auth", name: "User Auth & Roles (NextAuth/OAuth)", price: 69, days: 2 },
+    { id: "payments", name: "Stripe Checkout / Subscriptions", price: 79, days: 2 },
+    { id: "database", name: "MySQL / MongoDB Schema Design", price: 69, days: 1 },
+    { id: "seo", name: "Comprehensive SEO & OpenGraph Setup", price: 39, days: 1 },
+    { id: "analytics", name: "Google Analytics & Event Tracking", price: 29, days: 1 },
   ];
 
   const toggleAddon = (id: string) => {
@@ -67,7 +67,7 @@ export default function CostEstimator({ onQuoteSelected }: CostEstimatorProps) {
     return acc + (item ? item.days : 0);
   }, 0);
 
-  const expeditedCost = isExpedited ? 99 : 0;
+  const expeditedCost = isExpedited ? 69 : 0;
   const totalPrice = selectedBase.price + addonsCost + expeditedCost;
   const totalDays = Math.max(1, isExpedited ? Math.ceil((selectedBase.days + addonsDays) * 0.6) : selectedBase.days + addonsDays);
 
@@ -197,7 +197,7 @@ export default function CostEstimator({ onQuoteSelected }: CostEstimatorProps) {
                 </label>
               </div>
               <span className="text-xs font-bold text-amber-600 dark:text-amber-400">
-                +$99
+                +$69
               </span>
             </div>
           </div>
@@ -250,7 +250,7 @@ export default function CostEstimator({ onQuoteSelected }: CostEstimatorProps) {
                 {isExpedited && (
                   <div className="flex justify-between text-amber-600 dark:text-amber-400">
                     <span>Priority Fast-Track Delivery</span>
-                    <span className="font-semibold">+$99</span>
+                    <span className="font-semibold">+$69</span>
                   </div>
                 )}
               </div>
