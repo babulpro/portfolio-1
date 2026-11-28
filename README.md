@@ -9,6 +9,7 @@ Live showcase featuring production applications, case studies, interactive cost 
 ## 🚀 Live Projects Featured
 
 * **[inflomart](https://www.inflomart.com)** &mdash; Full-Stack Modern E-Commerce Platform
+* **[PizzaHub](https://pizzahub-ruddy-gamma.vercel.app/)** &mdash; Artisan Pizzeria & Delivery Platform ([GitHub](https://github.com/babulpro/pizzaHub))
 * **[SocialHub](https://socialwork-kappa.vercel.app/)** &mdash; Community Gathering & Event Discovery Web App
 * **[CanvasCraft BD](https://canvascraftbd.vercel.app/)** &mdash; Custom Art & Multi-Panel Wall Decor Storefront
 * **[Daily Bazar Dor](https://ajkerbazar.vercel.app/)** &mdash; Daily Commodity & Grocery Price Tracker

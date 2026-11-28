@@ -206,7 +206,7 @@ export const portfolioData: PortfolioData = {
         "A production-grade e-commerce application built for high conversion. Features smooth product browsing, responsive category filtering, cart management, and seamless order checkout.",
       category: "fullstack",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "E-Commerce", "Stripe"],
-      image: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=800&q=80",
+      image: "/inflomart.jpg",
       featured: true,
       metrics: "Sub-1s page loads & 98+ mobile PageSpeed score",
       problem:
@@ -223,6 +223,30 @@ export const portfolioData: PortfolioData = {
       ],
     },
     {
+      id: "pizzahub",
+      title: "PizzaHub - Artisan Pizzeria & Delivery Platform",
+      tagline: "Wood-fired artisan pizza ordering platform with real-time cart and swift delivery dispatch.",
+      description:
+        "A gourmet food ordering and delivery web platform enabling customers to customize wood-fired pizzas, configure artisan toppings, and complete swift deliveries from premier culinary kitchens.",
+      category: "fullstack",
+      tags: ["Next.js", "TypeScript", "Tailwind CSS", "E-Commerce", "Food Delivery", "Cart & Checkout"],
+      image: "/pizzhub.jpg",
+      featured: true,
+      metrics: "Sub-1s ordering checkout & 100% mobile responsive UI",
+      problem:
+        "Independent artisan pizzerias need a high-converting direct ordering channel to serve hungry local foodies without steep third-party marketplace commissions.",
+      solution:
+        "Developed an interactive pizza ordering experience with dynamic topping customization, persistent cart state, responsive hero showcases, and instant checkout dispatch.",
+      liveUrl: "https://pizzahub-ruddy-gamma.vercel.app/",
+      githubUrl: "https://github.com/babulpro/pizzaHub",
+      features: [
+        "Artisan wood-fired pizza menu with category filters",
+        "Interactive order customization and dynamic cart management",
+        "Modern dark-themed culinary visual aesthetic",
+        "Fast mobile-friendly ordering and delivery tracking flow",
+      ],
+    },
+    {
       id: "socialwork",
       title: "SocialHub - Community Gatherings & Events",
       tagline: "Social discovery and event platform connecting organizers, workshops, and attendees.",
@@ -230,7 +254,7 @@ export const portfolioData: PortfolioData = {
         "A full-stack community events platform where organizers can host conferences, tech meetups, and workshops in seconds, while attendees discover and register for local gatherings.",
       category: "fullstack",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "REST API", "Community", "Vercel"],
-      image: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
+      image: "/socialhub.jpg",
       featured: true,
       metrics: "Real-time event queries & 100% responsive mobile layout",
       problem:
@@ -255,7 +279,7 @@ export const portfolioData: PortfolioData = {
       category: "frontend",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "E-Commerce", "Customization"],
       image: "https://res.cloudinary.com/dmyekmpy3/image/upload/v1792781413/canvascraft/artworks/nwpi6mxuh2yqwnttlvkj.jpg",
-      featured: true,
+      featured: false,
       metrics: "Increased client inquiries by 45% via automated WhatsApp flow",
       problem:
         "Art and home decor shoppers needed a clear, visual way to configure custom canvas sizes, panel splits, and frames with immediate delivery cost transparency.",
@@ -278,7 +302,7 @@ export const portfolioData: PortfolioData = {
         "A daily commodity price monitoring platform enabling consumers to track current market rates, spot grocery price trends, and find daily discounts across local bazars.",
       category: "fullstack",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "Marketplace", "Prisma"],
-      image: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80",
+      image: "/bazarDor.jpg",
       featured: false,
       metrics: "Sub-100ms client caching & live commodity search",
       problem:
@@ -302,7 +326,7 @@ export const portfolioData: PortfolioData = {
         "A lightweight, mobile-first workout tracking application for lifters and gym-goers to record exercises, log sets/reps, track personal records, and monitor training volume.",
       category: "frontend",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "State Management", "Fitness"],
-      image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=80",
+      image: "/fitlog.jpg",
       featured: false,
       metrics: "Zero layout shift & instant offline-ready local storage",
       problem:
@@ -327,7 +351,7 @@ export const portfolioData: PortfolioData = {
       category: "api",
       tags: ["Node.js", "Express", "REST API", "JWT Auth", "MongoDB", "Vercel"],
       image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
-      featured: true,
+      featured: false,
       metrics: "Sub-150ms response latency & structured JSON documentation",
       problem:
         "Modern frontend apps require secure token authentication, sanitized payloads, and reliable RESTful endpoints to scale securely.",
