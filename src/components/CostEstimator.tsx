@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Calculator, Check, ArrowRight, ShieldCheck, Zap, Sparkles } from "lucide-react";
+import { Calculator, ArrowRight, ShieldCheck, Zap, Sparkles } from "lucide-react";
 
 interface CostEstimatorProps {
   onQuoteSelected?: (quoteSummary: string) => void;
@@ -136,7 +136,7 @@ export default function CostEstimator({ onQuoteSelected }: CostEstimatorProps) {
                         name="base_project_type"
                         value={opt.id}
                         checked={baseType === opt.id}
-                        onChange={() => setBaseType(opt.id as any)}
+                        onChange={() => setBaseType(opt.id as "landing" | "fullstack" | "fix" | "api")}
                         className="mt-1 text-blue-600 focus:ring-blue-500"
                       />
                     </div>

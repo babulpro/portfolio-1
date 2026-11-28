@@ -10,7 +10,6 @@ import {
   Check,
   Sparkles,
   MapPin,
-  Clock,
   ShieldCheck,
   Zap,
   ArrowRight,

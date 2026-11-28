@@ -1,19 +1,25 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore, useState } from "react";
 import { Sun, Moon, Laptop } from "lucide-react";
 
 type ThemeMode = "light" | "dark" | "system";
 
-export default function ThemeToggle() {
-  const [theme, setTheme] = useState<ThemeMode>("system");
-  const [mounted, setMounted] = useState(false);
+const emptySubscribe = () => () => {};
 
-  useEffect(() => {
-    setMounted(true);
-    const stored = (localStorage.getItem("theme") as ThemeMode) || "system";
-    setTheme(stored);
-  }, []);
+export default function ThemeToggle() {
+  const isMounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
+
+  const [theme, setTheme] = useState<ThemeMode>(() => {
+    if (typeof window !== "undefined") {
+      return (localStorage.getItem("theme") as ThemeMode) || "system";
+    }
+    return "system";
+  });
 
   const applyTheme = (mode: ThemeMode) => {
     setTheme(mode);
@@ -45,7 +51,7 @@ export default function ThemeToggle() {
     else applyTheme("system");
   };
 
-  if (!mounted) {
+  if (!isMounted) {
     return (
       <div className="w-9 h-9 rounded-full border border-slate-200 dark:border-slate-800 bg-slate-100/50 dark:bg-slate-800/50" />
     );

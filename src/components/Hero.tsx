@@ -6,14 +6,11 @@ import { portfolioData } from "@/data/portfolioData";
 import {
   ArrowRight,
   MessageSquare,
-  Sparkles,
   CheckCircle2,
-  Terminal,
   Code2,
   Zap,
   Star,
   Activity,
-  Check,
 } from "lucide-react";
 
 export default function Hero() {
@@ -314,7 +311,7 @@ export default function Hero() {
               )}
 
               <div className="pt-3 border-t border-slate-100 dark:border-slate-800/80 text-slate-500 text-xs flex items-center justify-between">
-                <span>// Tap tabs to inspect specs</span>
+                <span>{"// Tap tabs to inspect specs"}</span>
                 <a href="#services" className="text-blue-600 dark:text-blue-400 hover:underline font-medium">
                   View packages &rarr;
                 </a>

@@ -1,7 +1,7 @@
 "use client";
 
 import { portfolioData } from "@/data/portfolioData";
-import { Briefcase, Calendar, CheckCircle2, Award, Sparkles } from "lucide-react";
+import { Briefcase, Calendar, CheckCircle2, Award } from "lucide-react";
 
 export default function Experience() {
   const { experience } = portfolioData;

@@ -1,17 +1,12 @@
 "use client";
 
-import { useState, useEffect } from "react";
 import { portfolioData } from "@/data/portfolioData";
 import { ArrowUp } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./Icons";
 
 export default function Footer() {
   const { personal } = portfolioData;
-  const [year, setYear] = useState<number>(2026);
-
-  useEffect(() => {
-    setYear(new Date().getFullYear());
-  }, []);
+  const year = 2026;
 
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
